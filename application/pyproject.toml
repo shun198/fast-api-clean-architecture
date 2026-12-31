@@ -22,7 +22,7 @@ dependencies = [
     "requests>=2.34.2",
     "sendgrid>=6.12.5",
     "sqlalchemy>=2.1.9",
-    "sqlalchemy-utils>=0.41.2",
+    "sqlalchemy-utils>=0.43.0",
     "starlette-csrf>=3.0.0",
     "uvicorn>=0.34.2",
 ]
